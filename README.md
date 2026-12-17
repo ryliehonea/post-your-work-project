@@ -1,27 +1,18 @@
->**Note**: Please **fork** this Udacity repository so you have a **remote** repository in **your** GitHub account. Then you can clone the remote repository to your local machine. Later, as a part of the project, you will push your changes to the remote repository in your GitHub account.
 
 
-# Project Title
+# Bikeshare Project
 
-Describe what your project is about and what it does
+The goal of the Bikeshare project is to use Python to explore data related to bike share systems. It includes one Python file and one or more .csv data files.
 
 ## Information about how to use your project
 
-This could include:
-
-- Step-by-step instructions for installing or setting up your project.
-- Any software dependencies that need to be installed.
-- Instructions and examples for how to use your project, including any helpful code snippets.
-- Common issues and troubleshooting tips
-
-## Contribution guidelines
-
-If you welcome contributions, provide guidelines on how others can contribute to your project.
+This project does not have any dependencies. The user may utilize it to compare bike sharing data and explore various systems in major US cities' utilization of bike sharing systems.
 
 ## Credits
 
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
+This branch is forked from Udacity's repository which can be found at: https://github.com/udacity/post-your-work-project
 
 ## Date created
 
-Include the date you created this project and README file.
+This project was created on 12/16/2026.
+Latest update: 12/17/2026
