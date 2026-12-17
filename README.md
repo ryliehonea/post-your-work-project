@@ -4,7 +4,7 @@
 
 The goal of the Bikeshare project is to use Python to explore data related to bike share systems. It includes one Python file and one or more .csv data files.
 
-## Information about how to use your project
+## User Info and Use Case
 
 This project does not have any dependencies. The user may utilize it to compare bike sharing data and explore various systems in major US cities' utilization of bike sharing systems.
 
